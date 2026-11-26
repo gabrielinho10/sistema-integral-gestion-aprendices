@@ -1,0 +1,26 @@
+
+# Archivos de Java y Spring Boot
+**/target/
+**/.classpath
+**/.project
+**/.settings/
+
+# Configuración privada de Spring Boot
+**/src/main/resources/application.properties
+
+# React y Node
+**/node_modules/
+**/dist/
+
+# Variables privadas
+.env
+.env.*
+!.env.example
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.idea/
+.vscode/
